@@ -69,9 +69,9 @@ The App may request:
 - Bluetooth / Bluetooth Scan / Bluetooth Connect — discover and control DexPods devices.
 - Location (Android 10 and below only) — required by older Android versions for Bluetooth scanning; not used to track your GPS location for advertising.
 - Vibrate — haptic feedback during training.
-- Read media images — optional access when you choose a photo for a player profile or avatar from your gallery.
+- Photos — optional: pick a player profile photo via the system photo picker, or save a session summary image to your gallery when you tap Save to photos.
 
-You can deny optional permissions; some features may not work without them (for example, Bluetooth is required to use pods).
+You can deny optional access; some features may not work without them (for example, Bluetooth is required to use pods).
 
 
 6. Sharing of Information
