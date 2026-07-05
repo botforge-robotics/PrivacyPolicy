@@ -1,0 +1,144 @@
+DexPods Privacy Policy
+======================
+
+Effective date: July 5, 2026
+Last updated: July 5, 2026
+
+Developer: Botforge Robotics ("we", "us", "our")
+App name: DexPods
+Android package: com.botforge.dexpods
+Contact: botforgerobotics@gmail.com
+
+This Privacy Policy describes how DexPods ("the App") collects, uses, stores, and shares information when you use our reaction-training mobile application and connected Bluetooth light pods.
+
+By using DexPods, you agree to this Privacy Policy. If you do not agree, please do not use the App.
+
+
+1. Overview
+-----------
+
+DexPods is a sports and cognitive training app. It connects to DexPods hardware over Bluetooth, runs training drills, records session performance locally, and optionally syncs account and cloud library data when you sign in with Google.
+
+
+2. Information We Collect
+-------------------------
+
+2.1 Information you provide
+- Google account sign-in: name, email address, and profile photo URL (via Google Sign-In / Firebase Authentication).
+- Profile details you choose to add: profession, bio, coach verification requests, and similar profile fields.
+- Player profiles you create: name, date of birth, gender, height, weight, profession, and optional player photos selected from your device gallery.
+- Training configuration: custom drills, saved settings, and session notes you enter in the App.
+
+2.2 Information collected automatically
+- Training session data: reaction times, tap accuracy, missed/wrong taps, drill names, timestamps, and related performance metrics stored on your device.
+- Device and app data needed to operate the service: app version, authentication identifiers, and basic diagnostic information through Firebase/Google infrastructure.
+- Bluetooth: identifiers and connection state for DexPods devices you pair with the App. We do not use Bluetooth to track your real-world location on supported Android versions.
+
+2.3 Information from third parties
+- Google Sign-In and Firebase (Google LLC) provide authentication and cloud backend services.
+- Firebase Firestore may store your user profile, synced drills, leaderboard entries, and coach verification data when you are signed in and use cloud features.
+
+
+3. How We Use Information
+-------------------------
+
+We use collected information to:
+- Connect and control DexPods hardware during training sessions.
+- Display training history, statistics, and deep analytics.
+- Save and restore players, drills, and session results.
+- Sync your account and cloud drill library when signed in.
+- Operate leaderboards and coach features where enabled.
+- Improve reliability, security, and user experience.
+- Respond to support requests.
+
+
+4. Local Storage vs Cloud Storage
+-------------------------------
+
+- Much of your data (players, sessions, offline drills) is stored locally on your device using on-device databases.
+- When you sign in, selected data may sync to Firebase Firestore associated with your account.
+- You can use many training features without signing in; cloud sync and certain social/coach features require an account.
+
+
+5. Permissions (Android)
+--------------------------
+
+The App may request:
+
+- Internet — sign-in, cloud sync, drill library, and updates.
+- Bluetooth / Bluetooth Scan / Bluetooth Connect — discover and control DexPods devices.
+- Location (Android 10 and below only) — required by older Android versions for Bluetooth scanning; not used to track your GPS location for advertising.
+- Vibrate — haptic feedback during training.
+- Read media images — optional access when you choose a photo for a player profile or avatar from your gallery.
+
+You can deny optional permissions; some features may not work without them (for example, Bluetooth is required to use pods).
+
+
+6. Sharing of Information
+-------------------------
+
+We do not sell your personal information.
+
+We may share information with:
+- Service providers that help us run the App (e.g. Google Firebase for authentication and database hosting), subject to their privacy policies.
+- Other users only where you use social features (e.g. leaderboards displaying name and scores you choose to publish).
+- Authorities when required by law or to protect rights, safety, and security.
+
+Firebase/Google privacy information:
+https://policies.google.com/privacy
+
+
+7. Data Retention
+-----------------
+
+- Local data remains on your device until you delete it or uninstall the App.
+- Cloud data tied to your account is retained while your account is active and as needed to provide the service.
+- You may request deletion of your account and associated cloud data by contacting us at botforgerobotics@gmail.com.
+
+
+8. Security
+-----------
+
+We use reasonable technical and organizational measures to protect your information, including encrypted transport (HTTPS) for cloud services and industry-standard authentication. No method of transmission or storage is 100% secure.
+
+
+9. Children's Privacy
+---------------------
+
+DexPods is not directed at children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided us data, contact us and we will take appropriate steps to delete it.
+
+
+10. Your Choices and Rights
+---------------------------
+
+Depending on your location, you may have rights to access, correct, delete, or export your personal data, or to object to certain processing. To exercise these rights, email botforgerobotics@gmail.com with the subject "DexPods Privacy Request".
+
+You can:
+- Sign out of your Google account in the App.
+- Delete local players and session history within the App where supported.
+- Revoke Bluetooth or photo permissions in Android system settings.
+
+
+11. International Users
+-----------------------
+
+Your information may be processed in countries where we or our service providers operate (including the United States). By using the App, you consent to such processing subject to applicable law.
+
+
+12. Changes to This Policy
+--------------------------
+
+We may update this Privacy Policy from time to time. We will post the updated version at the same public URL used for Google Play and update the "Last updated" date. Continued use of the App after changes means you accept the revised policy.
+
+
+13. Contact Us
+--------------
+
+Botforge Robotics
+Email: botforgerobotics@gmail.com
+
+For privacy questions, data deletion requests, or policy concerns, contact us at the email above.
+
+
+---
+DexPods | Reaction training with smart light pods | com.botforge.dexpods
